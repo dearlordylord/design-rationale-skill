@@ -51,6 +51,14 @@ Read the record as the sole source. Can a new reader distinguish decisions from 
 
 Check factual attributions against originals separately. A reader can repeat a falsehood perfectly. State surviving gaps. Link settled decisions to their records and preserve the motivation here.
 
+## Check where the discussion would resume
+
+On creation or update, ask a fresh reader with only the draft what is settled, what they would ask first and what they would do next. If the original session is still available, recommend showing it the draft too. Ask independently before comparing answers.
+
+> Could someone resume our discussion from this alone? Which agreements, tentative ideas, reversals or objections did it lose or misstate? Where did we stop? What question comes next, and what would be premature? Point to the passages that could mislead a new reader.
+
+Verify discrepancies against the discussion where possible. Separate new suggestions from prior agreements. If the reader would skip a decision or reopen a settled one, repair the opening and retest. If the session is unavailable, continue with the surviving evidence and state the limit.
+
 ## Check what a returning reader can find
 
 For creation and updates, try entering through a concrete example, a symptom and a design question using only the title, headings and any index. Can the reader locate the explanation and its qualifications? If not, search the full text, including synonyms, before declaring a gap. Rename an opaque heading or add a short route from the reader's term to the explanation. Check the destination again. Index related warnings too. A term match alone does not recover an argument.

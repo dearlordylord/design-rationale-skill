@@ -36,6 +36,20 @@ One reader asked how small the replay boundary could be. At first this looked li
 
 The pilot exposed particular errors. One writer produced every sample, so it gave no evidence about what a succession of independent writers would preserve. The next design paired fresh writers with readers who had no access to the original discussion. The aim was to learn whether a record prepared by a capable writer would also work for a reader with less context. The trials did not calibrate model ability.
 
+## Would the original session resume in the same place?
+
+When the original discussion is still available, show the draft to the session where the design was discussed. A fresh reader can tell you what the draft communicates. The original session can compare that reading with the discussion, including corrections and agreements the writer left implicit.
+
+Ask a fresh reader first, without the discussion or any hints about the expected next step. “If you picked this up today, what would you take as settled, what would you ask first, and what would you do next?” Keep their answer separate until the original session has given its own account.
+
+Try this prompt with the original session.
+
+> Could someone resume our discussion from this document alone? What did we agree on, what did we only agree to explore, and where did we change our minds? Which reasons, objections or examples would a new reader miss? What was the last unanswered question? What would you do next, and what would be premature? Point to the passages that would send a new reader in the wrong direction.
+
+In the battle example, two fresh readers correctly explained the failure and both proposed running the three-ray experiment next. The discussion had stopped one step earlier, at whether to include a build-time transformation in the comparison of approaches. The heading “The next experiment” had turned a future acceptance test into an apparent instruction to start work. After the opening named the pending question and placed the experiment after comparison, two new readers put the comparison first. This checks the handoff in that example. It does not establish completeness.
+
+Check disagreements against the actual exchange when available. A returning session can introduce a new preference or misremember an agreement. Label new proposals, repair the record and try the question again with a fresh reader. If the original session is gone, use surviving sources and state what you could not check.
+
 ## Why keep the revision beside the question?
 
 [Earlier work](prior-art.md) suggested two alternatives to putting history inside each question. ARA separates current understanding from the history of research. QOC and IBIS make relationships among issues, options, criteria, and arguments visible. The original plan was to pass each form through several writers, hold back reader questions, and compare the answers with the full history. A correction would test whether a writer repaired dependent claims.
