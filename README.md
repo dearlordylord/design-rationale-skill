@@ -1,12 +1,25 @@
 # Design Rationale
 
-Pick up a design discussion after the original conversation is gone. This Codex skill keeps the questions people asked, the evidence that changed their minds, and the options still worth exploring.
+Pick up a design discussion after the original conversation is gone. This agent skill keeps the questions people asked, the evidence that changed their minds, and the options still worth exploring.
 
 A decision record tells you what the team chose and why. A design rationale can also tell you why a promising idea was tried first, what the trial actually showed, and what would make the team reconsider it. Keep accepted decisions in their existing records and link to them.
 
 ## Install
 
-Ask Codex to install the directory [skills/design-rationale](skills/design-rationale) from this repository using `$skill-installer`. For a checkout you plan to edit, run these commands from the repository root instead.
+The portable instructions are in [skills/design-rationale/SKILL.md](skills/design-rationale/SKILL.md). Copy or link that directory into your agent's skill directory, using its installation instructions. No runtime, plugin, Codex API or executable dependency is required.
+
+If your agent cannot load skills, give it the file directly.
+
+```text
+Read skills/design-rationale/SKILL.md and use its instructions to update
+design/distances.md from the attached notes.
+```
+
+The optional `agents/openai.yaml` supplies Codex interface metadata. Other agents can ignore it. Invocation syntax and automatic loading depend on the host. Ask for this workflow explicitly when you want to create, update or resume a record.
+
+### Codex installation
+
+Ask Codex's `$skill-installer` to install `skills/design-rationale` from this repository. To use an editable checkout, run these commands from the repository root.
 
 ```sh
 dir="${CODEX_HOME:-$HOME/.codex}/skills"
@@ -14,11 +27,11 @@ mkdir -p "$dir"
 ln -s "$PWD/skills/design-rationale" "$dir/design-rationale"
 ```
 
-Start a new Codex session. The skill requires explicit invocation. It runs when you ask for a review of the research. It does not watch sessions or recover material lost before an update.
+Start a new Codex session. Codex automatic invocation is disabled by the supplied metadata. The skill does not watch sessions or recover material lost before an update.
 
 ## Use
 
-Give the agent the record, if one exists, and the new material you want it to incorporate. The following are prompts, not command syntax.
+Give the agent the record, if one exists, and the new material you want it to incorporate. The examples use Codex’s invocation syntax. On another host, invoke the skill by its supported name or ask the agent to read SKILL.md directly.
 
 ```text
 $design-rationale Create design/distances.md from the attached meeting notes.
@@ -39,6 +52,8 @@ See a [worked example](examples/distances.md). A warning marks something the mai
 - [Related work](research/prior-art.md) identifies influences and differences.
 - [Independent updates](research/experiments/multi-generation.md) show how a plausible attribution survived several summaries.
 - [Finding an answer](research/experiments/findability.md) shows how a reader missed a relevant section even after opening most of the document.
+
+The trials used Codex sessions and the models named in the reports. Other agent hosts have not been exercised. The portable instructions can be used there, but their behavior still needs verification.
 
 These small trials exposed failures. They do not establish a best format, a success rate or a guarantee of completeness. The skill supplies editorial instructions. It has no automatic way to verify the truth of a report.
 
