@@ -1,0 +1,7 @@
+interface:
+  display_name: "Design Rationale"
+  short_description: "Preserve research questions, revisions and evidence"
+  default_prompt: "Use $design-rationale to update the reasoning behind an ongoing investigation."
+
+policy:
+  allow_implicit_invocation: false
